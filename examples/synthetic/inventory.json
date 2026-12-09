@@ -1,0 +1,134 @@
+{
+  "format": 2,
+  "limitations": [
+    "Entirely synthetic IDs, versions and settings; this file is not a maintainer inventory.",
+    "Only a few fictional sources are shown to illustrate the schema, including incomplete coverage.",
+    "Counts overlap by source and do not represent a unique application total."
+  ],
+  "platform": {
+    "architecture": "x86_64",
+    "system": "Linux"
+  },
+  "scope": {
+    "account": "synthetic-demonstration-only",
+    "extra_roots": {
+      "appimage_root": [],
+      "application_root": [],
+      "browser_root": [],
+      "portable_root": []
+    },
+    "filesystem_exclusions": [],
+    "online_metadata": false
+  },
+  "sources": {
+    "apt": {
+      "commands": [],
+      "count": 2,
+      "data": {
+        "excluded_defaults": [
+          "example-os-component"
+        ],
+        "items": [
+          {
+            "classification": "user",
+            "evidence": "reviewed-baseline",
+            "id": "example-user-tool",
+            "version": "1.2.3"
+          },
+          {
+            "classification": "candidate",
+            "evidence": "installed-source",
+            "id": "example-unverified-tool",
+            "version": "2.0.0"
+          }
+        ]
+      },
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "ok"
+    },
+    "browsers": {
+      "commands": [],
+      "count": 1,
+      "data": [
+        {
+          "browser": "example-chromium",
+          "extensions": [
+            {
+              "enabled": true,
+              "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "name": "Fictional Extension",
+              "version": "1.0.0"
+            }
+          ],
+          "native_messaging_hosts": [],
+          "preferences": {
+            "autofill.profile_enabled": false,
+            "translate.enabled": true
+          },
+          "profile": "Default",
+          "scope": "native"
+        }
+      ],
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "ok"
+    },
+    "editor-extensions": {
+      "commands": [],
+      "count": 1,
+      "data": {
+        "Example Editor": {
+          "default": [
+            {
+              "id": "example.publisher-tool",
+              "version": "3.0.0"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "ok"
+    },
+    "example-unimplemented-manager": {
+      "commands": [],
+      "count": 0,
+      "data": [],
+      "notes": [
+        "Fictional coverage gap; strict mode would reject it"
+      ],
+      "status": "unsupported"
+    },
+    "flatpak": {
+      "commands": [],
+      "count": 0,
+      "data": [],
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "ok"
+    },
+    "snap": {
+      "commands": [],
+      "count": 0,
+      "data": [],
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "absent"
+    },
+    "windows-registry": {
+      "commands": [],
+      "count": 0,
+      "data": [],
+      "notes": [
+        "Fictional fixture, not a machine observation"
+      ],
+      "status": "not_applicable"
+    }
+  }
+}

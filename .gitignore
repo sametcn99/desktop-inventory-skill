@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+.inventory.lock
+.local/
+desktop-inventory*/
+backups/
+**/inventory.json
+!examples/**

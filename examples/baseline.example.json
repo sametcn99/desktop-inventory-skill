@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "system": "Linux",
+  "evidence": "Fictional illustration only; replace with verified evidence for the target machine and OS image",
+  "defaults": {
+    "apt": ["example-os-component"]
+  },
+  "user": {
+    "apt": ["example-user-tool"]
+  }
+}
